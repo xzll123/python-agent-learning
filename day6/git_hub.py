@@ -9,7 +9,9 @@
 #     print(item["full_name"], item["stargazers_count"])
 import requests
 
-url = "https://api.github.com/nonexistent"
+# url = "https://api.github.com/nonexistent"
+
+url = "https://api.github.com/search/repositories"
 
 params = {"q": "langchain", "per_page": 5}
 
